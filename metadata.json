@@ -1,0 +1,6 @@
+{
+  "name": "Kural Studio",
+  "description": "Tamil creator voice-over studio for expressive narration, delivery direction, and studio WAV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
